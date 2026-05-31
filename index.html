@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>PBL Interaktif</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- HEADER -->
+
+    <div id="dynamicHeader" class="heroHeader hidden">
+
+  <div class="heroOverlay">
+
+    <img
+      id="headerAvatar"
+      src="aset gambar/mentor.png"
+      class="heroAvatar"
+    >
+
+    <div class="heroText">
+
+      <h1 id="headerTitle"></h1>
+
+      <p id="headerDesc"></p>
+
+    </div>
+
+  </div>
+
+</div>
+</div>
+
+    <!-- HOME -->
+
+    <section id="homePage" class="card">
+
+  <div class="introContainer">
+
+    <div class="introBubble">
+
+      <p id="introText"></p>
+
+      <button id="nextIntroBtn">
+        Next ➜
+      </button>
+
+    </div>
+
+    <div class="characterCard">
+
+  <img
+    src="aset gambar/yopipi.jpg"
+    class="introAvatar"
+  >
+
+  <div class="characterName"> Yopipi </div>
+
+  <div class="characterRole"> Alien Semester 15 </div>
+
+</div>
+
+  </div>
+
+</section>
+
+    <!-- THEME -->
+     
+    <section id="themePage" class="card hidden">
+
+    <div id="themeList"></div>
+
+</section>
+
+
+    <!--pop up code-->
+    <div id="themeModal" class="modal hidden">
+
+  <div class="modalContent">
+
+    <h2 id="modalTitle">
+      Pilih Tema
+    </h2>
+
+    <p id="modalText">
+      Mulai tema?
+    </p>
+
+    <div class="modalButtons">
+
+      <button onclick="closeModal()">
+        Batal
+      </button>
+
+      <button id="confirmModalBtn">
+        Mulai
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+    <!-- MATERIAL -->
+
+    <section id="materialPage" class="card hidden">
+
+
+      <!-- CHAT -->
+
+      <div id="chatArea"></div>
+
+      <!-- CHOICES -->
+
+      <div id="choicesArea"></div>
+
+    </section>
+
+    <!-- QUIZ -->
+
+    <section id="quizPage" class="card hidden">
+
+      <div class="topBar">
+
+        <span id="questionNumber">
+          Soal 1
+        </span>
+
+        <span id="scoreText">
+          Skor: 0
+        </span>
+
+      </div>
+
+      <div class="quizBox">
+
+        <h2 id="questionText">
+          Pertanyaan
+        </h2>
+
+        <div id="optionsArea"></div>
+
+      </div>
+
+    </section>
+
+    <!-- RESULT -->
+
+    <section id="resultPage" class="card hidden">
+
+      <h1>Hasil Pembelajaran</h1>
+
+      <div id="finalScore">
+        100
+      </div>
+
+      <p id="resultText">
+        Hebat!
+      </p>
+
+      <div class="buttonGroup">
+
+        <button onclick="retryQuiz()">
+          Kerjakan Ulang
+        </button>
+
+        <button id="retryMaterialBtn" onclick="retryMaterial()">
+          Ulang Materi
+        </button>
+
+        <button id="nextMaterialBtn" onclick="nextMaterial()">
+          Next Materi
+        </button>
+
+      </div>
+
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+  
+
+</body>
+
+</html>
